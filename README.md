@@ -1,16 +1,18 @@
 # MR-CCC: reproducibility repository
 
 [![DOI](https://zenodo.org/badge/1216664035.svg)](https://doi.org/10.5281/zenodo.23167575)
+[![Paper](https://img.shields.io/badge/Bioinformatics-10.1093%2Fbioinformatics%2Fbtag852-blue)](https://doi.org/10.1093/bioinformatics/btag852)
 
 This repository contains the scripts that reproduce the analyses, tables
 and figures in
 
 > Sarkar B, Ni Y (2026). *MR-CCC: Bayesian Mendelian Randomization for
-> Causal Cell–Cell Communication.* Bioinformatics, in press. Preprint:
-> arXiv:2604.23917. <https://arxiv.org/abs/2604.23917>
+> Causal Cell–Cell Communication.* Bioinformatics, btag852.
+> <https://doi.org/10.1093/bioinformatics/btag852>
 
-The method itself is distributed as the R package **MRCCC**
-(<https://github.com/bitansa/MRCCC>), which provides a validated user-facing
+The method itself is distributed as the Bioconductor package **MRCCC**
+(<https://bioconductor.org/packages/MRCCC>, source at
+<https://github.com/bitansa/MRCCC>), which provides a validated user-facing
 interface, documentation, a vignette and a test suite. This repository is
 deliberately separate: it holds the paper's analysis pipeline, its saved
 results, and the code that draws its figures, so that the package can be
@@ -352,11 +354,12 @@ Archived releases of this repository are on Zenodo:
 
 ```bibtex
 @article{sarkar2026mrccc,
-  title   = {{MR-CCC}: Bayesian Mendelian Randomization for Causal Cell--Cell Communication},
+  title   = {{MR-CCC}: Bayesian {M}endelian Randomization for Causal Cell--Cell Communication},
   author  = {Sarkar, Bitan and Ni, Yang},
   journal = {Bioinformatics},
-  note    = {In press. Preprint arXiv:2604.23917},
-  year    = {2026}
+  year    = {2026},
+  pages   = {btag852},
+  doi     = {10.1093/bioinformatics/btag852}
 }
 ```
 
