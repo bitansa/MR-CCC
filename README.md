@@ -7,7 +7,7 @@ This repository contains the scripts that reproduce the analyses, tables
 and figures in
 
 > Sarkar B, Ni Y (2026). *MR-CCC: Bayesian Mendelian Randomization for
-> Causal Cell–Cell Communication.* Bioinformatics, btag852.
+> Causal Cell–Cell Communication.* Bioinformatics, 42(12), btag852.
 > <https://doi.org/10.1093/bioinformatics/btag852>
 
 The method itself is distributed as the Bioconductor package **MRCCC**
@@ -358,6 +358,8 @@ Archived releases of this repository are on Zenodo:
   author  = {Sarkar, Bitan and Ni, Yang},
   journal = {Bioinformatics},
   year    = {2026},
+  volume  = {42},
+  number  = {12},
   pages   = {btag852},
   doi     = {10.1093/bioinformatics/btag852}
 }
